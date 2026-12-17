@@ -1,0 +1,15 @@
+TECHBUDDY LABS — PRACTICAL SUBMISSION
+
+Name: Venkat Kishore
+Unstop Registered Email: seelamvenkatakishore125@gmail.com
+
+Live Hosted URL: https://venkatakishore125.github.io/TechBuddy-Labs/
+GitHub Repository Link: https://github.com/Venkatakishore125/TechBuddy-Labs
+
+Tech stack and approach:
+Built using semantic HTML5, CSS3, and vanilla JavaScript.
+The page includes responsive layouts, mobile navigation, theme switching, and interactive hover states.
+The contact form includes client-side validation and accessible feedback.
+The project uses a lightweight, dependency-free structure for easy hosting and maintenance.
+
+Important: The contact form currently validates input in the browser only. Connect a form backend/provider before claiming that messages are delivered.
